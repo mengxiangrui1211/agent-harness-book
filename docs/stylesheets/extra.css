@@ -1,5 +1,35 @@
 /* 《执辔》站点定制样式 */
 
+/* ===== 书籍级正文版式 ===== */
+/* 中文正文：首行缩进两字符、两端对齐、放大行距 */
+.md-typeset p {
+  text-indent: 2em;
+  text-align: justify;
+  line-height: 1.85;
+  margin-bottom: 0.55em;
+}
+/* 非正文位置不缩进：列表、引用块、提示块、表格、代码说明 */
+.md-typeset li p,
+.md-typeset blockquote p,
+.md-typeset .admonition p,
+.md-typeset table p,
+.md-typeset figcaption p {
+  text-indent: 0;
+  text-align: left;
+}
+/* 引用块：左侧橙色轴线 */
+.md-typeset blockquote {
+  border-left: 4px solid #ff7a1a;
+  padding-left: 1em;
+  color: var(--md-default-fg-color--light);
+}
+/* 标题上下留白加大，接近图书章节节奏 */
+.md-typeset h2 {
+  margin-top: 2.2em;
+  letter-spacing: 0.02em;
+}
+
+/* ===== 首页封面 ===== */
 /* 首页封面：收窄、居中、细边框，如装裱的图版 */
 .md-typeset img[src="cover.png"] {
   display: block;
@@ -15,15 +45,6 @@
   font-weight: 700;
   letter-spacing: 0.06em;
 }
-
-/* 首页引文块：左侧橙色轴线 */
-.md-typeset blockquote {
-  border-left: 4px solid #ff7a1a;
-  padding-left: 1em;
-  color: var(--md-default-fg-color--light);
-}
-
-/* GitHub 仓库图标：提亮至纸白，悬停变橙（默认灰在深色页头几乎不可见） */
 .md-source__icon svg,
 .md-source__icon .md-icon svg {
   color: #E8E6E1;
