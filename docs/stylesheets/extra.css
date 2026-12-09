@@ -23,6 +23,15 @@
   color: var(--md-default-fg-color--light);
 }
 
+/* GitHub 仓库图标：提亮至纸白，悬停变橙（默认灰在深色页头几乎不可见） */
+.md-source__icon svg,
+.md-source__icon .md-icon svg {
+  color: #E8E6E1;
+}
+.md-source:hover .md-source__icon svg {
+  color: #ff7a1a;
+}
+
 /* 阅读线索表格：紧凑 */
 .md-typeset table:not([class]) {
   font-size: 0.78rem;
