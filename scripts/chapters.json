@@ -1,0 +1,400 @@
+{
+  "parts": [
+    { "dir": "第一篇-历史篇", "label": "第一篇　从 Claude 到 Agent Harness——智能体时代的技术演进" },
+    { "dir": "第二篇-理论篇", "label": "第二篇　Agent Harness 理论基础——从模型到智能体运行系统" },
+    { "dir": "第三篇-核心篇", "label": "第三篇　Claude Code 深度解析——Harness 的核心组件与运行机制" },
+    { "dir": "第四篇-高级篇", "label": "第四篇　高级 Agent 工程——从单智能体到自主协作系统" },
+    { "dir": "第五篇-实战篇", "label": "第五篇　从 Claude Code 到自研 Harness——工程实践" },
+    { "dir": "第六篇-未来篇", "label": "第六篇　Agent Harness 的未来——从开发工具到自主软件工程" }
+  ],
+  "chapters": [
+    {
+      "num": 1, "part": "第一篇-历史篇",
+      "title": "Anthropic 的诞生：Claude 背后的技术理念",
+      "target_words": "1.0-1.5万", "systems": [],
+      "sections": [
+        "1.1 成立背景与创立初衷（安全派路线）",
+        "1.2 Constitutional AI：用原则驯化模型",
+        "1.3 Helpful、Honest、Harmless 设计理念",
+        "1.4 从模型研究到 AI 产品化",
+        "1.5 Anthropic 的技术发展战略",
+        "1.6 Claude 与其他主流大模型的技术路线差异"
+      ]
+    },
+    {
+      "num": 2, "part": "第一篇-历史篇",
+      "title": "Claude 模型发展史：从 Claude 1 到新一代模型",
+      "target_words": "1.5-2.0万", "systems": [],
+      "sections": [
+        "2.1 Claude 1 与早期 API 生态（2023.03）",
+        "2.2 Claude 2 / 2.1：长上下文与工具使用雏形",
+        "2.3 Claude 3：模型家族化（2024.03）",
+        "2.4 Claude 3.5：编码能力与 Computer Use（2024.06/10）",
+        "2.5 Claude 3.7：Extended Thinking 混合推理（2025.02）",
+        "2.6 Claude 4：模型能力与 Agent 工程结合（2025.05）",
+        "2.7 4.5 → 4.8：长任务、effort 分档与 Adaptive Thinking（2025.09—2026.05）",
+        "2.8 Claude 5 家族：Opus 5 / 5.5 与 Fable、Mythos（2026.07—09）",
+        "2.9 模型能力演进对 Harness 架构的影响（每代模型，harness 如何做减法）"
+      ]
+    },
+    {
+      "num": 3, "part": "第一篇-历史篇",
+      "title": "从 Chatbot 到 Agent：智能体范式的转变",
+      "target_words": "1.0-1.5万", "systems": [],
+      "sections": [
+        "3.1 传统 Chatbot 的工作方式与 Prompt Engineering 的局限",
+        "3.2 Function Calling 与 Tool Use 的出现",
+        "3.3 ReAct：Reasoning + Acting 思想",
+        "3.4 Agent 的基本工作循环",
+        "3.5 从单轮交互到自主任务执行，从单 Agent 到 Multi-Agent",
+        "3.6 为什么更强的模型仍然需要外部运行系统",
+        "3.7 Agent 工程化需求与 Harness 的诞生",
+        "3.8 先行者启示录：AutoGPT 的野望与失败、SWE-bench 与学术 harness、Devin（2024.03）"
+      ]
+    },
+    {
+      "num": 4, "part": "第一篇-历史篇",
+      "title": "Claude Code 的诞生：Anthropic 如何构建 Coding Agent",
+      "target_words": "1.0-1.5万", "systems": [],
+      "sections": [
+        "4.1 产品定位与设计初衷",
+        "4.2 2025.02.24：Research Preview，为什么是终端",
+        "4.3 与传统代码补全工具的区别",
+        "4.4 从终端 Agent 到 IDE / Web / 桌面 / 移动（五端一核）",
+        "4.5 2025.05.22 GA：与 Claude 4 同日的组合拳",
+        "4.6 Claude Agent SDK：把内核交出去",
+        "4.7 2026 年架构演进：Auto Mode / Cowork / Dynamic Workflows",
+        "4.8 \"Claude Code is the harness, Claude is the model inside it\" 的思想内涵"
+      ]
+    },
+    {
+      "num": 5, "part": "第二篇-理论篇",
+      "title": "什么是 Agent Harness",
+      "target_words": "1.5-2.0万", "systems": ["全部（总览）"],
+      "sections": [
+        "5.1 Harness 一词的来源与技术语境（马具本义 → 评测 harness → 产品 harness 的语义迁移）",
+        "5.2 Agent、Model、Runtime、Harness 的关系",
+        "5.3 Harness vs Framework vs Scaffold vs Orchestrator",
+        "5.4 Agent Harness 的核心组成（八系统总览）",
+        "5.5 设计目标与参考架构",
+        "5.6 理论前沿：arXiv《What makes a harness a harness》《From Model Scaling to System Scaling》——Harness 即系统基础设施",
+        "5.7 实证：固定模型、只改 harness，SWE-bench 分数差三倍"
+      ]
+    },
+    {
+      "num": 6, "part": "第二篇-理论篇",
+      "title": "Agent Loop：智能体的执行循环",
+      "target_words": "1.0-1.5万", "systems": ["Execution System"],
+      "sections": [
+        "6.1 基本原理：Observe → Think → Act → Feedback → Continue → Stop",
+        "6.2 工具调用失败、超时与重试",
+        "6.3 终止条件与死循环控制",
+        "6.4 Extended Thinking 与 Adaptive Thinking：思考如何进环",
+        "6.5 Claude Code 的 Agentic Loop 分析"
+      ]
+    },
+    {
+      "num": 7, "part": "第二篇-理论篇",
+      "title": "Context Engineering：上下文工程",
+      "target_words": "1.0-1.5万", "systems": ["Context Engineering"],
+      "sections": [
+        "7.1 为什么上下文是 Agent 的核心资源（上下文是新的 RAM）",
+        "7.2 Prompt Engineering vs Context Engineering",
+        "7.3 System Prompt 与指令层级",
+        "7.4 项目上下文与代码库上下文、动态加载",
+        "7.5 Token 预算与 Context Compaction",
+        "7.6 上下文污染与无效信息控制",
+        "7.7 Claude Code 的上下文管理机制"
+      ]
+    },
+    {
+      "num": 8, "part": "第二篇-理论篇",
+      "title": "Memory Engineering：智能体记忆系统",
+      "target_words": "1.0-1.5万", "systems": ["Memory System"],
+      "sections": [
+        "8.1 工作记忆与长期记忆、Session vs Persistent",
+        "8.2 文件系统记忆与结构化记忆",
+        "8.3 记忆检索与更新",
+        "8.4 多会话之间的状态延续",
+        "8.5 Claude Code Auto Memory 的工程实践"
+      ]
+    },
+    {
+      "num": 9, "part": "第二篇-理论篇",
+      "title": "Agent Reliability：可靠性、安全性与可控性",
+      "target_words": "1.0-1.5万", "systems": ["Security System", "Reliability System"],
+      "sections": [
+        "9.1 为什么 Agent 不能只追求自主性",
+        "9.2 权限系统与操作边界、Human-in-the-loop",
+        "9.3 Sandbox 沙箱执行",
+        "9.4 Checkpoint 与状态恢复、Retry / Fallback",
+        "9.5 输出验证与质量控制",
+        "9.6 Observability：日志、追踪与监控",
+        "9.7 构建可控、可审计的 Agent"
+      ]
+    },
+    {
+      "num": 10, "part": "第三篇-核心篇",
+      "title": "Claude Code 整体架构与工作原理",
+      "target_words": "1.5-2.0万", "systems": ["全部（实例化）"],
+      "sections": [
+        "10.1 产品架构与五端运行形态",
+        "10.2 启动与初始化流程",
+        "10.3 Agent 主循环与任务执行机制",
+        "10.4 模型与工具的交互、文件系统访问、Shell 执行",
+        "10.5 工具结果如何返回模型",
+        "10.6 会话管理与任务生命周期"
+      ]
+    },
+    {
+      "num": 11, "part": "第三篇-核心篇",
+      "title": "CLAUDE.md：项目上下文与指令管理",
+      "target_words": "1.0-1.5万", "systems": ["Context Engineering"],
+      "sections": [
+        "11.1 设计理念与层级结构（全局 / 项目 / 目录级嵌套）",
+        "11.2 Rules：模块化项目规则",
+        "11.3 高质量项目指令的设计方法",
+        "11.4 指令冲突与上下文优先级",
+        "11.5 CLAUDE.md 与 Skills 的边界；与 AGENTS.md 流派的对照",
+        "11.6 大型代码库与企业级规范"
+      ]
+    },
+    {
+      "num": 12, "part": "第三篇-核心篇",
+      "title": "Skills：Agent 专业能力的封装体系",
+      "target_words": "1.5-2.0万", "systems": ["Capability System"],
+      "sections": [
+        "12.1 提出背景与 2025.10.16 正式发布",
+        "12.2 设计思想：不是 Prompt 模板，而是文件夹式能力封装",
+        "12.3 SKILL.md 规范、YAML Frontmatter、渐进式披露（Progressive Disclosure）",
+        "12.4 自动发现与按需加载；Scripts / References / Assets 组织",
+        "12.5 Skill 与 Prompt、MCP、Subagents 的区别",
+        "12.6 高质量 Skill 设计方法、组合与复用",
+        "12.7 Marketplace 与分发机制",
+        "12.8 2025.12.18 开放标准 + 2026 生态（合作伙伴目录、AAIF、agentskills.io）",
+        "12.9 Skills 的安全风险与治理；从个人 Skill 到企业级 Skill 体系"
+      ]
+    },
+    {
+      "num": 13, "part": "第三篇-核心篇",
+      "title": "MCP：Agent 与外部世界的连接协议",
+      "target_words": "1.5-2.0万", "systems": ["Tool System"],
+      "sections": [
+        "13.1 诞生背景与 2024.11.25 发布",
+        "13.2 设计目标与架构：Host / Client / Server；Tools / Resources / Prompts",
+        "13.3 生命周期与通信机制：STDIO 与 Streamable HTTP",
+        "13.4 身份认证与授权",
+        "13.5 Claude Code 如何使用 MCP；本地与远程 MCP",
+        "13.6 MCP Server 开发与调试",
+        "13.7 MCP 与 Function Calling 的关系；与 Skills 的协作",
+        "13.8 安全风险与权限管理；企业级应用",
+        "13.9 生态史：OpenAI 跟进（2025.03）到\"AI 界的 USB-C\""
+      ]
+    },
+    {
+      "num": 14, "part": "第三篇-核心篇",
+      "title": "Hooks：Agent 生命周期与事件驱动机制",
+      "target_words": "1.0-1.5万", "systems": ["Event System"],
+      "sections": [
+        "14.1 为什么需要 Hooks：从模型自主判断到确定性执行",
+        "14.2 生命周期事件：PreToolUse / PostToolUse / UserPromptSubmit / SessionStart / Stop / SubagentStop",
+        "14.3 Hook 输入、输出与执行协议；Shell Hooks 与 Prompt Hooks",
+        "14.4 用 Hooks 实现自动化测试与安全检查",
+        "14.5 Hooks 与 Skills 的边界",
+        "14.6 工程实践与最佳设计"
+      ]
+    },
+    {
+      "num": 15, "part": "第三篇-核心篇",
+      "title": "Subagents：任务委派与专业化智能体",
+      "target_words": "1.0-1.5万", "systems": ["Memory System", "Security System"],
+      "sections": [
+        "15.1 为什么需要 Subagents：上下文隔离与专业分工",
+        "15.2 主 Agent 与子 Agent 的关系；定义与配置文件",
+        "15.3 Custom Subagents 的发展（2025.07）",
+        "15.4 工具权限与模型选择；任务委派与结果返回",
+        "15.5 Explore / Plan / General-purpose 等内置 Agent",
+        "15.6 并行任务与执行协调、成本与性能管理",
+        "15.7 多 Agent 任务分解实践；构建专业化 Agent 团队"
+      ]
+    },
+    {
+      "num": 16, "part": "第三篇-核心篇",
+      "title": "Plugins：Harness 能力的封装与分发",
+      "target_words": "1.0-1.5万", "systems": ["Capability System", "Event System"],
+      "sections": [
+        "16.1 为什么需要 Plugin 机制（2025.10.09 公测）",
+        "16.2 设计思想与目录结构、Manifest 配置",
+        "16.3 Plugin 中的 Skills / Commands / Agents / Hooks / MCP Server",
+        "16.4 Marketplace 与插件分发",
+        "16.5 团队级 Plugin 管理、版本管理与更新",
+        "16.6 构建企业内部 Agent 能力市场（Cowork 私有市场 2026.02）"
+      ]
+    },
+    {
+      "num": 17, "part": "第三篇-核心篇",
+      "title": "Permissions 与 Execution：执行权限和运行环境",
+      "target_words": "1.0-1.5万", "systems": ["Security System"],
+      "sections": [
+        "17.1 Agent 为什么不能无限制执行",
+        "17.2 权限模式：Allow / Ask / Deny",
+        "17.3 工具调用、文件访问与 Bash 命令的权限控制",
+        "17.4 Sandbox 与隔离执行",
+        "17.5 Auto Mode（2026.03）：权限确认的自动化演进",
+        "17.6 危险操作识别与防护；企业安全策略"
+      ]
+    },
+    {
+      "num": 18, "part": "第三篇-核心篇",
+      "title": "Session、Memory 与长时间运行机制",
+      "target_words": "1.0-1.5万", "systems": ["Memory System", "Reliability System"],
+      "sections": [
+        "18.1 Session 生命周期；会话恢复与继续执行",
+        "18.2 Auto Memory 运行机制；上下文压缩与会话交接",
+        "18.3 Checkpoint 与 Rewind",
+        "18.4 Background Tasks",
+        "18.5 多上下文窗口之间的信息传递",
+        "18.6 长任务执行实践与可持续运行的 Agent"
+      ]
+    },
+    {
+      "num": 19, "part": "第四篇-高级篇",
+      "title": "Multi-Agent：多智能体协作架构",
+      "target_words": "1.0-1.5万", "systems": ["全部（编排层）"],
+      "sections": [
+        "19.1 发展背景；单 Agent vs Multi-Agent",
+        "19.2 Orchestration 模式：Supervisor / Planner-Executor / Peer-to-Peer",
+        "19.3 Agent Teams 的设计与演进（2026.02）",
+        "19.4 共享任务列表与协作状态；并行执行与冲突管理",
+        "19.5 Agent 间消息传递；成本、延迟与质量控制",
+        "19.6 多智能体系统的适用边界（过度并行的失败模式）"
+      ]
+    },
+    {
+      "num": 20, "part": "第四篇-高级篇",
+      "title": "Long-running Agents：长期自主任务执行",
+      "target_words": "1.0-1.5万", "systems": ["Reliability System", "Memory System"],
+      "sections": [
+        "20.1 什么是 Long-running Agent；为什么长任务容易失败",
+        "20.2 上下文窗口与任务连续性",
+        "20.3 Initializer Agent 与 Coding Agent 的分工（《Effective Harnesses for Long-running Agents》2025.11.26 精读）",
+        "20.4 Progress Tracking；文件化状态与交接文档",
+        "20.5 自动恢复与断点续跑；多会话协同",
+        "20.6 Dynamic Workflows：数百 Agent 的编排时代（2026.05.28）"
+      ]
+    },
+    {
+      "num": 21, "part": "第四篇-高级篇",
+      "title": "Agent Evaluation：评估与质量验证",
+      "target_words": "1.0-1.5万", "systems": ["Reliability System"],
+      "sections": [
+        "21.1 为什么传统软件测试不足以评估 Agent",
+        "21.2 Benchmark：SWE-bench 等；Task Completion Rate / Tool Use Accuracy / Execution Success Rate",
+        "21.3 结果质量与过程质量评估",
+        "21.4 自动化回归测试；Agent 行为追踪与失败案例分析",
+        "21.5 评测的镜子：SWE-bench 分数里有多少属于 harness",
+        "21.6 构建 Agent Evaluation Framework"
+      ]
+    },
+    {
+      "num": 22, "part": "第四篇-高级篇",
+      "title": "Agent Security：智能体安全与治理",
+      "target_words": "1.0-1.5万", "systems": ["Security System"],
+      "sections": [
+        "22.1 Prompt Injection 与 Indirect Prompt Injection",
+        "22.2 Tool Poisoning；恶意 Skills 与供应链风险",
+        "22.3 MCP Server 安全；数据泄露与权限越界",
+        "22.4 Agent 身份与授权；审计日志与操作追踪",
+        "22.5 企业 Agent Governance；构建可信 Agent 运行环境"
+      ]
+    },
+    {
+      "num": 23, "part": "第五篇-实战篇",
+      "title": "Claude Agent SDK：复用 Claude Code 的 Harness",
+      "target_words": "1.0-1.5万", "systems": ["全部（复用视角）"],
+      "sections": [
+        "23.1 从 Claude Code SDK 到 Claude Agent SDK（2025.09.29）",
+        "23.2 核心能力：工具、上下文管理、权限框架、Subagents、Hooks",
+        "23.3 SDK 与 CLI 的区别；Agent Session 与执行上下文",
+        "23.4 事件流与结果处理",
+        "23.5 构建第一个自定义 Agent；将 Claude Code 能力集成到自己的应用"
+      ]
+    },
+    {
+      "num": 24, "part": "第五篇-实战篇",
+      "title": "从零设计一个 Agent Harness",
+      "target_words": "1.5-2.0万", "systems": ["全部（自建视角）"],
+      "sections": [
+        "24.1 需求分析与总体架构设计",
+        "24.2 组件逐个实现：Model Adapter / Agent Loop 引擎 / Tool Registry / Context Manager / Memory Manager / Skill Loader / MCP Client / Hook Engine / Permission Manager / Session Manager / Execution Engine / Observability",
+        "24.3 从原型到生产环境",
+        "24.4 自建 harness 设计清单：八系统逐项检核"
+      ]
+    },
+    {
+      "num": 25, "part": "第五篇-实战篇",
+      "title": "实战项目一：构建 Coding Agent",
+      "target_words": "1.5-2.0万", "systems": ["Execution System", "Reliability System"],
+      "sections": [
+        "25.1 项目目标与总体架构",
+        "25.2 接入模型；实现文件读写与代码修改、终端命令执行",
+        "25.3 实现工具调用循环；接入 Skills 与 MCP",
+        "25.4 增加测试验证与权限控制；实现任务恢复",
+        "25.5 构建完整的自主编程 Agent"
+      ]
+    },
+    {
+      "num": 26, "part": "第五篇-实战篇",
+      "title": "实战项目二：构建专业化嵌入式开发 Agent",
+      "target_words": "1.5-2.0万", "systems": ["全部（贯穿案例收官）"],
+      "sections": [
+        "26.1 嵌入式开发中的 Agent 应用场景；总体架构",
+        "26.2 串口日志分析 Skill；AT 指令测试 Skill；模组 SDK 知识 Skill",
+        "26.3 MCP 串口工具 Server；自动化测试 Hooks",
+        "26.4 多 Agent 协同分析日志、自动定位代码异常",
+        "26.5 测试执行与结果验证",
+        "26.6 构建完整的嵌入式开发 Harness（八系统全部落地）"
+      ]
+    },
+    {
+      "num": 27, "part": "第六篇-未来篇",
+      "title": "Agent Harness 的生态与竞争格局",
+      "target_words": "1.0-1.5万", "systems": [],
+      "sections": [
+        "27.1 Claude Code vs Codex（AGENTS.md 流派）vs Gemini CLI 的架构思路",
+        "27.2 GitHub Copilot 的演进（2021.10 → Agent Mode 2025.02 → CLI 2025.09）",
+        "27.3 开源 Agent Framework 与 Runtime（OpenClaw 等）",
+        "27.4 MCP 与 Agent Skills 双标准：标准化终局与 AAIF 治理",
+        "27.5 开源 vs 商业 Harness；企业级 Agent 基础设施",
+        "27.6 Harness 会不会成为 AI 时代的基础软件（操作系统级猜想）"
+      ]
+    },
+    {
+      "num": 28, "part": "第六篇-未来篇",
+      "title": "自主智能体时代：软件工程的下一次演进",
+      "target_words": "1.0-1.5万", "systems": [],
+      "sections": [
+        "28.1 从 AI 辅助编程到 AI 自主编程；从人类写代码到 Agent 交付任务",
+        "28.2 Agent 与传统软件工程流程的融合；开发团队的 Agent 化",
+        "28.3 Agent 能力的标准化与可迁移性；长期自主运行的智能体",
+        "28.4 Harness 的未来架构；人类工程师的角色变化",
+        "28.5 从 Copilot 到 Autonomous Software Engineering",
+        "28.6 尾声：智能的骨架——回到六十年的长镜头与《执辔》之喻"
+      ]
+    }
+  ],
+  "appendices": [
+    { "id": "A", "title": "Anthropic 与 Claude 完整发展时间线（2021—2026，三轨排版，可拉页）" },
+    { "id": "B", "title": "Claude 全系列模型版本及发布时间索引（以 System Cards 为准）" },
+    { "id": "C", "title": "Claude Code 完整功能演进时间线（Changelog 逐项考据）" },
+    { "id": "D", "title": "Skills 提出 → 发布 → 标准化 → AAIF 生态发展史" },
+    { "id": "E", "title": "MCP 发展时间线与协议版本索引" },
+    { "id": "F", "title": "Claude Code 命令、配置文件与环境变量参考" },
+    { "id": "G", "title": "SKILL.md 完整规范与开发模板" },
+    { "id": "H", "title": "CLAUDE.md 企业项目模板" },
+    { "id": "I", "title": "Hooks、Subagents、Plugins 实战模板" },
+    { "id": "J", "title": "Agent Harness 核心术语中英对照表" },
+    { "id": "K", "title": "主流 Agent Harness 与 Framework 对比表" },
+    { "id": "L", "title": "推荐论文、官方文档与开源项目清单" }
+  ]
+}

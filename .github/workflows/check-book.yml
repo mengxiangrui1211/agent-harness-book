@@ -1,0 +1,23 @@
+name: check-book
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 校验章节完整性
+        run: python scripts/check_book.py
+
+      - name: 字数报告
+        if: always()
+        run: echo "字数报告见上方校验输出"
