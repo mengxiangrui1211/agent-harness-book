@@ -1,0 +1,127 @@
+site_name: 执辔 · Agent Harness 技术专著
+site_description: "《执辔》—— Agent Harness 与智能体工程：从 Claude Code 到自主智能体。模型决定智能的上限，Harness 决定智能能否转化为可靠的行动。"
+site_author: mengxiangrui1211
+site_url: https://mengxiangrui1211.github.io/agent-harness-book/
+
+repo_url: https://github.com/mengxiangrui1211/agent-harness-book
+repo_name: mengxiangrui1211/agent-harness-book
+edit_uri: edit/main/
+
+# 章节源文件位于 docs/（单一数据源），构建产物输出到 site/
+docs_dir: docs
+site_dir: site
+exclude_docs: |
+  README.md
+
+theme:
+  name: material
+  language: zh
+  palette:
+    # 执辔视觉体系：黑（工程与底层）、橙（执行与动力）、白（纸面与专业）
+    - scheme: default
+      primary: black
+      accent: orange
+      toggle:
+        icon: material/brightness-4
+        name: 深色模式
+    - scheme: slate
+      primary: black
+      accent: orange
+      toggle:
+        icon: material/brightness-7
+        name: 浅色模式
+  font:
+    text: Noto Sans SC
+    code: JetBrains Mono
+  icon:
+    logo: material/horse-variant-fast
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - content.tabs.link
+    - announce.dismiss
+
+nav:
+  - 首页: index.md
+  - 序言: 00-序言.md
+  - 目录: 目录.md
+  - 第一篇 · 历史篇:
+      - 第 1 章 Anthropic 的诞生: 第一篇-历史篇/01-Anthropic 的诞生：Claude 背后的技术理念.md
+      - 第 2 章 Claude 模型发展史: 第一篇-历史篇/02-Claude 模型发展史：从 Claude 1 到新一代模型.md
+      - 第 3 章 从 Chatbot 到 Agent: 第一篇-历史篇/03-从 Chatbot 到 Agent：智能体范式的转变.md
+      - 第 4 章 Claude Code 的诞生: 第一篇-历史篇/04-Claude Code 的诞生：Anthropic 如何构建 Coding Agent.md
+  - 第二篇 · 理论篇:
+      - 第 5 章 什么是 Agent Harness: 第二篇-理论篇/05-什么是 Agent Harness.md
+      - 第 6 章 Agent Loop: 第二篇-理论篇/06-Agent Loop：智能体的执行循环.md
+      - 第 7 章 Context Engineering: 第二篇-理论篇/07-Context Engineering：上下文工程.md
+      - 第 8 章 Memory Engineering: 第二篇-理论篇/08-Memory Engineering：智能体记忆系统.md
+      - 第 9 章 Agent Reliability: 第二篇-理论篇/09-Agent Reliability：可靠性、安全性与可控性.md
+  - 第三篇 · 核心篇:
+      - 第 10 章 整体架构与工作原理: 第三篇-核心篇/10-Claude Code 整体架构与工作原理.md
+      - 第 11 章 CLAUDE.md: 第三篇-核心篇/11-CLAUDE.md：项目上下文与指令管理.md
+      - 第 12 章 Skills: 第三篇-核心篇/12-Skills：Agent 专业能力的封装体系.md
+      - 第 13 章 MCP: 第三篇-核心篇/13-MCP：Agent 与外部世界的连接协议.md
+      - 第 14 章 Hooks: 第三篇-核心篇/14-Hooks：Agent 生命周期与事件驱动机制.md
+      - 第 15 章 Subagents: 第三篇-核心篇/15-Subagents：任务委派与专业化智能体.md
+      - 第 16 章 Plugins: 第三篇-核心篇/16-Plugins：Harness 能力的封装与分发.md
+      - 第 17 章 Permissions 与 Execution: 第三篇-核心篇/17-Permissions 与 Execution：执行权限和运行环境.md
+      - 第 18 章 Session、Memory 与长时间运行: 第三篇-核心篇/18-Session、Memory 与长时间运行机制.md
+  - 第四篇 · 高级篇:
+      - 第 19 章 Multi-Agent: 第四篇-高级篇/19-Multi-Agent：多智能体协作架构.md
+      - 第 20 章 Long-running Agents: 第四篇-高级篇/20-Long-running Agents：长期自主任务执行.md
+      - 第 21 章 Agent Evaluation: 第四篇-高级篇/21-Agent Evaluation：评估与质量验证.md
+      - 第 22 章 Agent Security: 第四篇-高级篇/22-Agent Security：智能体安全与治理.md
+  - 第五篇 · 实战篇:
+      - 第 23 章 Claude Agent SDK: 第五篇-实战篇/23-Claude Agent SDK：复用 Claude Code 的 Harness.md
+      - 第 24 章 从零设计一个 Agent Harness: 第五篇-实战篇/24-从零设计一个 Agent Harness.md
+      - 第 25 章 实战项目一 Coding Agent: 第五篇-实战篇/25-实战项目一：构建 Coding Agent.md
+      - 第 26 章 实战项目二 嵌入式 Agent: 第五篇-实战篇/26-实战项目二：构建专业化嵌入式开发 Agent.md
+  - 第六篇 · 未来篇:
+      - 第 27 章 生态与竞争格局: 第六篇-未来篇/27-Agent Harness 的生态与竞争格局.md
+      - 第 28 章 自主智能体时代: 第六篇-未来篇/28-自主智能体时代：软件工程的下一次演进.md
+  - 附录:
+      - A 全史大事年表: 附录/A-Anthropic 与 Claude 完整发展时间线（2021—2026，三轨排版，可拉页）.md
+      - B 模型版本索引: 附录/B-Claude 全系列模型版本及发布时间索引（以 System Cards 为准）.md
+      - C Claude Code 功能演进: 附录/C-Claude Code 完整功能演进时间线（Changelog 逐项考据）.md
+      - D Skills 生态史: 附录/D-Skills 提出 → 发布 → 标准化 → AAIF 生态发展史.md
+      - E MCP 时间线: 附录/E-MCP 发展时间线与协议版本索引.md
+      - F 命令与配置参考: 附录/F-Claude Code 命令、配置文件与环境变量参考.md
+      - G SKILL.md 规范模板: 附录/G-SKILL.md 完整规范与开发模板.md
+      - H CLAUDE.md 企业模板: 附录/H-CLAUDE.md 企业项目模板.md
+      - I 实战模板: 附录/I-Hooks、Subagents、Plugins 实战模板.md
+      - J 术语中英对照表: 附录/J-Agent Harness 核心术语中英对照表.md
+      - K Harness 对比表: 附录/K-主流 Agent Harness 与 Framework 对比表.md
+      - L 参考资料清单: 附录/L-推荐论文、官方文档与开源项目清单.md
+
+plugins:
+  - search:
+      separator: '[\s\u200b\u3000，。；：？！、]'
+  - minify:
+      minify_html: true
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - tables
+  - toc:
+      permalink: true
+  - def_list
+  - attr_list
+  - md_in_html

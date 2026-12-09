@@ -13,9 +13,10 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+DOCS = ROOT / "docs"
 DATA = ROOT / "scripts" / "chapters.json"
 
-REQUIRED_FILES = ["README.md", "00-序言.md", "目录.md"]
+REQUIRED_FILES = ["README.md", "docs/00-序言.md", "docs/目录.md", "docs/index.md"]
 STATUS_VALUES = {"未开始", "草稿", "初稿", "定稿"}
 
 
@@ -50,7 +51,7 @@ def main() -> int:
     report = []
     for ch in data["chapters"]:
         num = f"{ch['num']:02d}"
-        path = ROOT / ch["part"] / f"{num}-{ch['title']}.md"
+        path = DOCS / ch["part"] / f"{num}-{ch['title']}.md"
         if not path.exists():
             errors.append(f"章节文件缺失: {path}")
             continue
@@ -68,7 +69,7 @@ def main() -> int:
         report.append((f"第{ch['num']}章", ch["title"], meta.get("状态", "?"), wc))
 
     for ap in data["appendices"]:
-        path = ROOT / "附录" / f"{ap['id']}-{ap['title']}.md"
+        path = DOCS / "附录" / f"{ap['id']}-{ap['title']}.md"
         if not path.exists():
             errors.append(f"附录文件缺失: {path}")
 

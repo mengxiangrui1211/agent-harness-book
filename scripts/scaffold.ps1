@@ -1,6 +1,6 @@
 ﻿# 根据 scripts/chapters.json 生成章节与附录骨架文件（重复运行会跳过已存在的文件）
 $ErrorActionPreference = "Stop"
-$root = Split-Path -Parent $PSScriptRoot
+$root = Join-Path (Split-Path -Parent $PSScriptRoot) "docs"
 $data = Get-Content (Join-Path $PSScriptRoot "chapters.json") -Raw -Encoding UTF8 | ConvertFrom-Json
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 

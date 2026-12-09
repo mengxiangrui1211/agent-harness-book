@@ -32,18 +32,27 @@ Claude Code 是全书主线案例，但真正要回答的问题是一个更大�
 
 ```
 README.md               ← 本文件
-00-序言.md              ← 从造车之道，到智能体工程
-目录.md                 ← 主目录 v2.0（合并版，含日期核验标记）
-第一篇-历史篇/          ← 第 01—04 章：从 Claude 到 Agent Harness
-第二篇-理论篇/          ← 第 05—09 章：Harness 八大系统解剖
-第三篇-核心篇/          ← 第 10—18 章：Claude Code 深度解析（全书核心）
-第四篇-高级篇/          ← 第 19—22 章：多智能体与长期运行
-第五篇-实战篇/          ← 第 23—26 章：Agent SDK 与自研 Harness（含嵌入式实战）
-第六篇-未来篇/          ← 第 27—28 章：生态格局与未来演进
-附录/                   ← A—L：时间线、规范、模板、术语表
-scripts/                ← 章节数据 chapters.json、校验脚本、脚手架
-.github/workflows/      ← CI：章节完整性校验
+mkdocs.yml              ← 在线阅读站配置（MkDocs Material）
+requirements.txt        ← 文档站依赖
+.github/workflows/      ← CI：章节校验 + 在线阅读站自动部署
+docs/                   ← 全部书籍内容（在线阅读站与校验脚本的单一数据源）
+├── index.md            ← 站点首页（封面 + 导读）
+├── 00-序言.md          ← 从造车之道，到智能体工程
+├── 目录.md             ← 主目录 v2.0（合并版，含日期核验标记）
+├── cover.png           ← 封面（scripts/design_cover.py 生成）
+├── 第一篇-历史篇/      ← 第 01—04 章：从 Claude 到 Agent Harness
+├── 第二篇-理论篇/      ← 第 05—09 章：Harness 八大系统解剖
+├── 第三篇-核心篇/      ← 第 10—18 章：Claude Code 深度解析（全书核心）
+├── 第四篇-高级篇/      ← 第 19—22 章：多智能体与长期运行
+├── 第五篇-实战篇/      ← 第 23—26 章：Agent SDK 与自研 Harness（含嵌入式实战）
+├── 第六篇-未来篇/      ← 第 27—28 章：生态格局与未来演进
+└── 附录/               ← A—L：时间线、规范、模板、术语表
+scripts/                ← chapters.json（章节数据源）、scaffold、check_book.py、封面渲染
 ```
+
+## 在线阅读
+
+推送到 main 后自动部署至 **https://mengxiangrui1211.github.io/agent-harness-book/**（GitHub Pages，由 deploy-docs 工作流构建）。
 
 ## 写作进度
 

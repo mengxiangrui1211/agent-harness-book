@@ -10,5 +10,6 @@ __pycache__/
 Thumbs.db
 
 # 构建产物
+site/
 dist/
 build/
