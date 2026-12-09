@@ -37,7 +37,7 @@ theme:
     code: JetBrains Mono
   icon:
     logo: images/logo.png
-    repo: octicon/mark-github-16
+    repo: octicons/mark-github-16
   logo: images/logo.png
   favicon: images/logo.png
   features:
