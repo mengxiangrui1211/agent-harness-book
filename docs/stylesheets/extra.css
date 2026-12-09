@@ -1,5 +1,18 @@
 /* 《执辔》站点定制样式 */
 
+/* ===== 书卷气质 ===== */
+/* 衬线标题（回退系统宋体）：书卷气 */
+.md-typeset h1, .md-typeset h2, .md-typeset h3 {
+  font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+}
+/* 浅色模式纸色背景（御舆同款米白基调） */
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #fafaf8;
+}
+[data-md-color-scheme="default"] .md-header {
+  background-color: rgba(20, 21, 26, 0.97);
+}
+
 /* ===== 书籍级正文版式 ===== */
 /* 中文正文：首行缩进两字符、两端对齐、放大行距 */
 .md-typeset p {

@@ -46,6 +46,7 @@ theme:
     - navigation.expand
     - navigation.top
     - navigation.footer
+    - navigation.progress
     - content.code.copy
     - content.tabs.link
     - announce.dismiss
