@@ -37,6 +37,43 @@
   display: none;
 }
 
+/* 主题切换：药丸开关样式（避免误认为设置齿轮） */
+.md-header__option label.md-header__button {
+  width: 46px;
+  height: 26px;
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0 0.3rem;
+  vertical-align: middle;
+}
+.md-header__option label.md-header__button .md-icon svg {
+  width: 15px;
+  height: 15px;
+  color: #E8E6E1;
+  transition: transform 0.25s ease;
+}
+/* 浅色模式：太阳靠左（"关"位），药丸用暗色底 */
+[data-md-color-scheme="default"] .md-header__option label.md-header__button {
+  background: rgba(0, 0, 0, 0.08);
+  border-color: rgba(0, 0, 0, 0.15);
+}
+[data-md-color-scheme="default"] .md-header__option label.md-header__button .md-icon svg {
+  color: #5A5F68;
+  transform: translateX(-11px);
+}
+/* 深色模式：月亮靠右（"开"位） */
+[data-md-color-scheme="slate"] .md-header__option label.md-header__button .md-icon svg {
+  transform: translateX(11px);
+}
+.md-header__option label.md-header__button:hover {
+  border-color: #ff7a1a;
+}
+
 /* 阅读线索表格：紧凑 */
 .md-typeset table:not([class]) {
   font-size: 0.78rem;

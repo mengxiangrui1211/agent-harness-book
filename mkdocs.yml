@@ -24,14 +24,14 @@ theme:
       primary: black
       accent: orange
       toggle:
-        icon: material/brightness-4
-        name: 深色模式
+        icon: material/weather-sunny
+        name: 切换到深色模式
     - scheme: slate
       primary: black
       accent: orange
       toggle:
-        icon: material/brightness-7
-        name: 浅色模式
+        icon: material/weather-night
+        name: 切换到浅色模式
   font:
     text: Noto Sans SC
     code: JetBrains Mono
