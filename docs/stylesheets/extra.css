@@ -32,6 +32,11 @@
   color: #ff7a1a;
 }
 
+/* 只显示仓库名一行：隐藏 Star / Fork 计数 */
+.md-source__facts {
+  display: none;
+}
+
 /* 阅读线索表格：紧凑 */
 .md-typeset table:not([class]) {
   font-size: 0.78rem;
