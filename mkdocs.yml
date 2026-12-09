@@ -36,9 +36,9 @@ theme:
     text: Noto Sans SC
     code: JetBrains Mono
   icon:
-    logo: images/logo.svg
-  logo: images/logo.svg
-  favicon: images/logo.svg
+    logo: images/logo.png
+  logo: images/logo.png
+  favicon: images/logo.png
   features:
     - navigation.tabs
     - navigation.sections

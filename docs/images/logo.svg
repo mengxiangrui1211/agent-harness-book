@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <!-- 执辔 logo：朱印（与封面右下"御"印同源） -->
-  <rect x="2" y="2" width="44" height="44" rx="7" fill="#FF7A1A"/>
-  <rect x="4.5" y="4.5" width="39" height="39" rx="5" fill="none" stroke="#0A0A0B" stroke-opacity="0.55" stroke-width="1.4"/>
-  <text x="24" y="25.5" text-anchor="middle" dominant-baseline="central"
-        font-family="'Noto Serif SC','Source Han Serif SC','SimSun',serif"
-        font-size="30" font-weight="700" fill="#0A0A0B">御</text>
-</svg>
