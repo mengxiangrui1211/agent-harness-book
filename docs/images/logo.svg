@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- 执辔 logo：橙色方印 + 缰绳收敛 motif（呼应封面构图） -->
+  <rect x="2" y="2" width="44" height="44" rx="6" fill="#FF7A1A"/>
+  <g stroke="#0A0A0B" stroke-width="2.2" fill="none" stroke-linecap="round">
+    <path d="M10 8 C 18 16, 26 22, 33 30"/>
+    <path d="M20 6 C 24 14, 28 20, 33 30"/>
+    <path d="M30 6 C 31 14, 32 20, 33 30"/>
+    <path d="M40 8 C 37 16, 35 22, 33 30"/>
+  </g>
+  <rect x="29.5" y="26.5" width="7" height="7" fill="#0A0A0B"/>
+  <path d="M33 34 L33 40" stroke="#0A0A0B" stroke-width="2.8" stroke-linecap="round"/>
+</svg>

@@ -4,8 +4,10 @@ site_author: mengxiangrui1211
 site_url: https://mengxiangrui1211.github.io/agent-harness-book/
 
 repo_url: https://github.com/mengxiangrui1211/agent-harness-book
-repo_name: mengxiangrui1211/agent-harness-book
+repo_name: agent-harness-book
 edit_uri: edit/main/
+
+copyright: Copyright &copy; 2026 《执辔》 · Agent Harness 与智能体工程
 
 # 章节源文件位于 docs/（单一数据源），构建产物输出到 site/
 docs_dir: docs
@@ -34,7 +36,9 @@ theme:
     text: Noto Sans SC
     code: JetBrains Mono
   icon:
-    logo: material/horse-variant-fast
+    logo: images/logo.svg
+  logo: images/logo.svg
+  favicon: images/logo.svg
   features:
     - navigation.tabs
     - navigation.sections
@@ -102,6 +106,9 @@ plugins:
       separator: '[\s\u200b\u3000，。；：？！、]'
   - minify:
       minify_html: true
+
+extra_css:
+  - stylesheets/extra.css
 
 markdown_extensions:
   - admonition

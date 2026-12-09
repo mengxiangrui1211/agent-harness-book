@@ -1,0 +1,29 @@
+/* 《执辔》站点定制样式 */
+
+/* 首页封面：收窄、居中、细边框，如装裱的图版 */
+.md-typeset img[src="cover.png"] {
+  display: block;
+  max-width: 720px;
+  margin: 1.2em auto 0.4em;
+  border-radius: 8px;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+/* 首页主标题：更沉着的墨色 */
+.md-typeset h1:first-child {
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+/* 首页引文块：左侧橙色轴线 */
+.md-typeset blockquote {
+  border-left: 4px solid #ff7a1a;
+  padding-left: 1em;
+  color: var(--md-default-fg-color--light);
+}
+
+/* 阅读线索表格：紧凑 */
+.md-typeset table:not([class]) {
+  font-size: 0.78rem;
+}
