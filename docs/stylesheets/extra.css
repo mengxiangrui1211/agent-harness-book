@@ -104,11 +104,11 @@
   box-shadow: 0 6px 24px rgba(26, 26, 26, 0.14);
 }
 
-/* 图注：居中小字 */
+/* 图注：居中小字（em 相对正文字号打折——rem 会被 Material 的 body 缩放抵消） */
 .md-typeset .figure-caption {
   text-align: center;
   text-indent: 0;
-  font-size: 0.85rem;
+  font-size: 0.78em;
   color: var(--md-default-fg-color--light);
 }
 
