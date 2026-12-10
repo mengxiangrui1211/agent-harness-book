@@ -30,53 +30,53 @@ Claude Code 是全书的主线案例，但真正要回答的，是一个更大�
 
 <div class="grid cards" markdown>
 
-- ### 第一篇 · 历史篇
+- :material-history: **第一篇 · 历史篇**
 
-  ---
+    ---
 
-  从 Anthropic 成立到 Opus 5.5，模型轨 / 协议轨 / 产品轨三线交织的完整演进史——理解 Harness 为什么在这个时刻出现。
+    从 Anthropic 成立到 Opus 5.5，模型轨 / 协议轨 / 产品轨三线交织的完整演进史——理解 Harness 为什么在这个时刻出现。
 
-  [:arrow_forward: 进入第一篇](第一篇-历史篇/01-Anthropic 的诞生：Claude 背后的技术理念.md)
+    [:material-arrow-right: 进入第一篇](第一篇-历史篇/01-Anthropic 的诞生：Claude 背后的技术理念.md)
 
-- ### 第二篇 · 理论篇
+- :material-lan-connect: **第二篇 · 理论篇**
 
-  ---
+    ---
 
-  把 Harness 拆解为八大系统，建立可分析、可设计、可实现的架构模型。
+    把 Harness 拆解为八大系统，建立可分析、可设计、可实现的架构模型。
 
-  [:arrow_forward: 进入第二篇](第二篇-理论篇/05-什么是 Agent Harness.md)
+    [:material-arrow-right: 进入第二篇](第二篇-理论篇/05-什么是 Agent Harness.md)
 
-- ### 第三篇 · 核心篇
+- :material-code-braces: **第三篇 · 核心篇**
 
-  ---
+    ---
 
-  以 Claude Code 为解剖样本，逐组件研究 CLAUDE.md、Skills、MCP、Hooks、Subagents、Plugins 的机制与工程用法。
+    以 Claude Code 为解剖样本，逐组件研究 CLAUDE.md、Skills、MCP、Hooks、Subagents、Plugins 的机制与工程用法。
 
-  [:arrow_forward: 进入第三篇](第三篇-核心篇/10-Claude Code 整体架构与工作原理.md)
+    [:material-arrow-right: 进入第三篇](第三篇-核心篇/10-Claude Code 整体架构与工作原理.md)
 
-- ### 第四篇 · 高级篇
+- :material-account-group: **第四篇 · 高级篇**
 
-  ---
+    ---
 
-  多智能体编排、长期自主任务、评估框架与安全治理。
+    多智能体编排、长期自主任务、评估框架与安全治理。
 
-  [:arrow_forward: 进入第四篇](第四篇-高级篇/19-Multi-Agent：多智能体协作架构.md)
+    [:material-arrow-right: 进入第四篇](第四篇-高级篇/19-Multi-Agent：多智能体协作架构.md)
 
-- ### 第五篇 · 实战篇
+- :material-tools: **第五篇 · 实战篇**
 
-  ---
+    ---
 
-  用 Agent SDK 自建 Harness，最终落地一个连接真实硬件的嵌入式开发智能体。
+    用 Agent SDK 自建 Harness，最终落地一个连接真实硬件的嵌入式开发智能体。
 
-  [:arrow_forward: 进入第五篇](第五篇-实战篇/23-Claude Agent SDK：复用 Claude Code 的 Harness.md)
+    [:material-arrow-right: 进入第五篇](第五篇-实战篇/23-Claude Agent SDK：复用 Claude Code 的 Harness.md)
 
-- ### 第六篇 · 未来篇
+- :material-compass: **第六篇 · 未来篇**
 
-  ---
+    ---
 
-  生态竞争格局、双标准治理，以及人类工程师的角色变化。
+    生态竞争格局、双标准治理，以及人类工程师的角色变化。
 
-  [:arrow_forward: 进入第六篇](第六篇-未来篇/27-Agent Harness 的生态与竞争格局.md)
+    [:material-arrow-right: 进入第六篇](第六篇-未来篇/27-Agent Harness 的生态与竞争格局.md)
 
 </div>
 

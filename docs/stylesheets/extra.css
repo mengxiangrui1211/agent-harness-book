@@ -21,12 +21,13 @@
   line-height: 1.85;
   margin-bottom: 0.55em;
 }
-/* 非正文位置不缩进：列表、引用块、提示块、表格、代码说明 */
+/* 非正文位置不缩进：列表、引用块、提示块、表格、卡片 */
 .md-typeset li p,
 .md-typeset blockquote p,
 .md-typeset .admonition p,
 .md-typeset table p,
-.md-typeset figcaption p {
+.md-typeset figcaption p,
+.md-typeset .grid p {
   text-indent: 0;
   text-align: left;
 }
