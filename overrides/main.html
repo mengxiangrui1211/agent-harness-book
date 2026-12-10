@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+<!-- 一次性清除浏览器存储的旧配色偏好，使"封面模式"默认生效（v1） -->
+<script>
+  (function () {
+    try {
+      if (!localStorage.getItem("zhifei-palette-reset-v1")) {
+        Object.keys(localStorage)
+          .filter(function (k) { return k.endsWith(".__palette"); })
+          .forEach(function (k) { localStorage.removeItem(k); });
+        localStorage.setItem("zhifei-palette-reset-v1", "1");
+      }
+    } catch (e) {}
+  })();
+</script>
+{{ super() }}
+{% endblock %}

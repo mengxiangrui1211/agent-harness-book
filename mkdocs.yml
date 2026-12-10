@@ -40,6 +40,7 @@ theme:
     repo: octicons/mark-github-16
   logo: images/logo.png
   favicon: images/logo.png
+  custom_dir: overrides
   features:
     - navigation.tabs
     - navigation.sections

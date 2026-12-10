@@ -14,6 +14,26 @@
 }
 
 /* ===== 封面配色体系：黑 #0A0A0B / 纸白 #E8E6E1 / 橙 #FF7A1A ===== */
+/* 卡片悬停：浮现封面配色（作者设计） */
+.md-typeset .grid.cards > ul > li {
+  transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+.md-typeset .grid.cards > ul > li:hover {
+  background: #0a0a0b;
+  border-color: #ff7a1a;
+  box-shadow: 0 10px 28px rgba(255, 122, 26, 0.18);
+  transform: translateY(-4px);
+}
+.md-typeset .grid.cards > ul > li:hover p,
+.md-typeset .grid.cards > ul > li:hover strong {
+  color: #e8e6e1;
+}
+.md-typeset .grid.cards > ul > li:hover a {
+  color: #ff7a1a;
+}
+.md-typeset .grid.cards > ul > li:hover hr {
+  border-color: rgba(232, 230, 225, 0.2);
+}
 /* 浅色模式：纸白底 + 黑字，链接用深一档的橙保证对比度，悬停亮橙 */
 [data-md-color-scheme="default"] {
   --md-typeset-a-color: #b45309;
