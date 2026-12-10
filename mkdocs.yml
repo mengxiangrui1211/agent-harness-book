@@ -19,19 +19,19 @@ theme:
   name: material
   language: zh
   palette:
-    # 执辔视觉体系：黑（工程与底层）、橙（执行与动力）、白（纸面与专业）
-    - scheme: default
-      primary: black
-      accent: orange
-      toggle:
-        icon: material/weather-sunny
-        name: 切换到深色模式
+    # 默认深色"封面模式"（黑橙白），可切换浅色纸白
     - scheme: slate
       primary: black
       accent: orange
       toggle:
         icon: material/weather-night
         name: 切换到浅色模式
+    - scheme: default
+      primary: black
+      accent: orange
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到深色模式
   font:
     text: Noto Sans SC
     code: JetBrains Mono
