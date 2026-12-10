@@ -14,30 +14,40 @@
 }
 
 /* ===== 封面配色体系：黑 #0A0A0B / 纸白 #E8E6E1 / 橙 #FF7A1A ===== */
-/* 卡片悬停：浮现封面配色（作者设计） */
-.md-typeset .grid.cards > ul > li {
+/* 卡片悬停（深色模式）：浮现封面配色（作者设计） */
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li {
   transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
 }
-.md-typeset .grid.cards > ul > li:hover {
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:hover {
   background: #0a0a0b;
   border-color: #ff7a1a;
   box-shadow: 0 10px 28px rgba(255, 122, 26, 0.18);
   transform: translateY(-4px);
 }
-.md-typeset .grid.cards > ul > li:hover p,
-.md-typeset .grid.cards > ul > li:hover strong {
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:hover p,
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:hover strong {
   color: #e8e6e1;
 }
-.md-typeset .grid.cards > ul > li:hover a {
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:hover a {
   color: #ff7a1a;
 }
-.md-typeset .grid.cards > ul > li:hover hr {
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:hover hr {
   border-color: rgba(232, 230, 225, 0.2);
+}
+/* 卡片悬停（浅色模式）：橙色轻染，不做黑块 */
+[data-md-color-scheme="default"] .md-typeset .grid.cards > ul > li:hover {
+  background: #fff3e9;
+  border-color: #ff7a1a;
+  box-shadow: 0 10px 28px rgba(255, 122, 26, 0.15);
+  transform: translateY(-4px);
+}
+[data-md-color-scheme="default"] .md-typeset .grid.cards > ul > li:hover a {
+  color: #b45309;
 }
 /* 浅色模式：纸白底 + 黑字，链接用深一档的橙保证对比度，悬停亮橙 */
 [data-md-color-scheme="default"] {
-  --md-typeset-a-color: #b45309;
-  --md-accent-fg-color: #ff7a1a;
+  --md-typeset-a-color: #b45309 !important;
+  --md-accent-fg-color: #ff7a1a !important;
 }
 /* 深色模式：与封面完全同款 */
 [data-md-color-scheme="slate"] {
@@ -45,8 +55,8 @@
   --md-default-fg-color: #e8e6e1;
   --md-primary-fg-color: #141518;
   --md-header-bg-color: #141518;
-  --md-typeset-a-color: #ff7a1a;
-  --md-accent-fg-color: #ff7a1a;
+  --md-typeset-a-color: #ff7a1a !important;
+  --md-accent-fg-color: #ff7a1a !important;
   --md-code-bg-color: #141518;
 }
 
@@ -146,6 +156,11 @@
 }
 .md-header__option label.md-header__button:hover {
   border-color: #ff7a1a;
+}
+/* 修复双开关：Material 用 hidden 属性隐藏非当前方案的开关，
+   我们的 display:inline-flex 会覆盖浏览器对 [hidden] 的默认隐藏，必须显式补回 */
+.md-header__option label.md-header__button[hidden] {
+  display: none;
 }
 
 /* 阅读线索表格：紧凑 */
