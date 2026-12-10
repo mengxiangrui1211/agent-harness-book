@@ -30,7 +30,7 @@ Claude Code 是全书的主线案例，但真正要回答的，是一个更大�
 
 <div class="grid cards" markdown>
 
-- :material-history: **第一篇 · 历史篇**
+- **第一篇 · 历史篇**
 
     ---
 
@@ -38,7 +38,7 @@ Claude Code 是全书的主线案例，但真正要回答的，是一个更大�
 
     [:material-arrow-right: 进入第一篇](第一篇-历史篇/01-Anthropic 的诞生：Claude 背后的技术理念.md)
 
-- :material-lan-connect: **第二篇 · 理论篇**
+- **第二篇 · 理论篇**
 
     ---
 
@@ -46,7 +46,7 @@ Claude Code 是全书的主线案例，但真正要回答的，是一个更大�
 
     [:material-arrow-right: 进入第二篇](第二篇-理论篇/05-什么是 Agent Harness.md)
 
-- :material-code-braces: **第三篇 · 核心篇**
+- **第三篇 · 核心篇**
 
     ---
 
@@ -54,7 +54,7 @@ Claude Code 是全书的主线案例，但真正要回答的，是一个更大�
 
     [:material-arrow-right: 进入第三篇](第三篇-核心篇/10-Claude Code 整体架构与工作原理.md)
 
-- :material-account-group: **第四篇 · 高级篇**
+- **第四篇 · 高级篇**
 
     ---
 
@@ -62,7 +62,7 @@ Claude Code 是全书的主线案例，但真正要回答的，是一个更大�
 
     [:material-arrow-right: 进入第四篇](第四篇-高级篇/19-Multi-Agent：多智能体协作架构.md)
 
-- :material-tools: **第五篇 · 实战篇**
+- **第五篇 · 实战篇**
 
     ---
 
@@ -70,7 +70,7 @@ Claude Code 是全书的主线案例，但真正要回答的，是一个更大�
 
     [:material-arrow-right: 进入第五篇](第五篇-实战篇/23-Claude Agent SDK：复用 Claude Code 的 Harness.md)
 
-- :material-compass: **第六篇 · 未来篇**
+- **第六篇 · 未来篇**
 
     ---
 
