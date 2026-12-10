@@ -93,15 +93,10 @@
 }
 
 /* ===== 首页封面 ===== */
-/* 封面与图版：收窄、居中、可见边界（子页面资源路径带 ../ 前缀，故用后缀匹配） */
+/* 封面与图版：收窄、居中、可见边界（目录通配：新增图无需改 CSS；子页面路径带 ../ 前缀，含 "/images/" 即可命中） */
 .md-typeset img[src$="cover.png"],
-.md-typeset img[src$="images/structure.png"],
-.md-typeset img[src$="images/thresholds.png"],
-.md-typeset img[src$="images/cc_architecture.png"],
-.md-typeset img[src$="images/ch1_workshop.png"],
-.md-typeset img[src$="images/ch1_avalanche.png"],
-.md-typeset img[src$="images/ch1_charioteer.png"],
-.md-typeset img[src$="images/ch10_opener.png"] {
+.md-typeset img[src*="/images/"],
+.md-typeset img[src^="images/"] {
   display: block;
   max-width: 680px;
   margin: 1.2em auto 0.2em;
