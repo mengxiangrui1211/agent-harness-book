@@ -93,9 +93,9 @@
 }
 
 /* ===== 首页封面 ===== */
-/* 封面与图版：收窄、居中、可见边界（图底纯白与页面底有区别） */
-.md-typeset img[src="cover.png"],
-.md-typeset img[src="images/structure.png"] {
+/* 封面与图版：收窄、居中、可见边界（子页面资源路径带 ../ 前缀，故用后缀匹配） */
+.md-typeset img[src$="cover.png"],
+.md-typeset img[src$="images/structure.png"] {
   display: block;
   max-width: 680px;
   margin: 1.2em auto 0.2em;
