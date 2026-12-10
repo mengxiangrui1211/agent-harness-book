@@ -46,6 +46,7 @@ def arrow(d, x, y0, y1):
 
 
 def tag_right(d, text, y, font, color=ORANGE_DEEP):
+    """右侧篇章标签（中文字体渲染，橙色描边胶囊）。"""
     w = d.textlength(text, font=font)
     x = W - M - w - 26
     d.rounded_rectangle([x - 14, y - 8, x + w + 14, y + 40], radius=16,
@@ -64,12 +65,7 @@ def main():
     img = Image.new("RGB", (W, H), PAPER)
     d = ImageDraw.Draw(img)
 
-    # ---- 图版标注 ----
-    f_plate = ImageFont.truetype(F_MONO, 26)
-    d.text((M + 30, 84), "PLATE No.002", font=f_plate, fill=GRAY)
-    d.line([(M + 250, 100), (W - M - 270, 100)], fill=BORDER, width=1)
-    d.text((W - M - 30 - d.textlength("FIGURE 0-1", font=f_plate), 84),
-           "FIGURE 0-1", font=f_plate, fill=GRAY)
+    f_tag = ImageFont.truetype(F_CN_LIGHT, 28)  # 篇章标签：中文字体（等宽英文字体无 CJK 字形）
 
     # ---- 书名区 ----
     f_title = ImageFont.truetype(F_CN_HEAVY, 108)
@@ -78,7 +74,6 @@ def main():
     center(d, "Agent Harness 工程", 340, f_sub1, INK)
     f_sub2 = ImageFont.truetype(F_CN_LIGHT, 30)
     center(d, "从 Claude Code 到自主智能体工程", 408, f_sub2, GRAY)
-    f_tag = ImageFont.truetype(F_MONO, 26)
 
     # ---- 层一：文化源头 ----
     y1 = 520
@@ -87,7 +82,7 @@ def main():
     center(d, "文化源头：《考工记》· 百工协作", y1 + 38, f_block, INK)
     f_quote = ImageFont.truetype(F_CN_LIGHT, 32)
     center(d, "一器而工聚焉者，车为多。", y1 + 122, f_quote, GRAY)
-    tag_right(d, "序言·引子｜第八节", y1 + 60, f_tag)
+    tag_right(d, "序言·引子｜第八节", y1 + 114, f_tag)
 
     arrow(d, W // 2, y1 + 210, y1 + 290)
 
@@ -96,7 +91,7 @@ def main():
     card(d, [M, y2, W - M, y2 + 190])
     center(d, "驾驭哲学：《执辔》· 系统驾驭", y2 + 38, f_block, INK)
     center(d, "善御马者，正衔勒，齐辔策。", y2 + 122, f_quote, GRAY)
-    tag_right(d, "序言·二｜八", y2 + 60, f_tag)
+    tag_right(d, "序言·二｜八", y2 + 114, f_tag)
 
     arrow(d, W // 2, y2 + 210, y2 + 290)
 
@@ -133,7 +128,7 @@ def main():
     card(d, [M, y4, W - M, y4 + 190])
     center(d, "技术实践：Claude Code", y4 + 38, f_block, INK)
     center(d, "研究 · 拆解 · 实践 · 构建", y4 + 122, f_quote, GRAY)
-    tag_right(d, "第三篇｜第五篇", y4 + 60, f_tag)
+    tag_right(d, "第三篇｜第五篇", y4 + 114, f_tag)
 
     arrow(d, W // 2, y4 + 210, y4 + 290)
 
@@ -142,11 +137,9 @@ def main():
     card(d, [M, y5, W - M, y5 + 190])
     center(d, "自主智能体工程", y5 + 38, f_block, INK)
     center(d, "从工具使用者，到 Harness 构建者", y5 + 122, f_quote, GRAY)
-    tag_right(d, "第六篇", y5 + 60, f_tag)
+    tag_right(d, "第六篇", y5 + 114, f_tag)
 
-    # ---- 图注 ----
-    f_cap = ImageFont.truetype(F_CN_LIGHT, 28)
-    center(d, "图 0-1　全书思想结构总览（层级 → 对应篇章）", y5 + 240, f_cap, GRAY)
+    # ---- 图注不画进图内：以 Markdown 题注形式放在图片下方 ----
 
     img.save(OUT, "PNG")
     print(f"saved: {OUT}")
