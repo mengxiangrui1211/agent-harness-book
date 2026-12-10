@@ -93,15 +93,15 @@
 }
 
 /* ===== 首页封面 ===== */
-/* 封面与图版：收窄、居中、细边框，如装裱的图版 */
+/* 封面与图版：收窄、居中、可见边界（图底纯白与页面底有区别） */
 .md-typeset img[src="cover.png"],
 .md-typeset img[src="images/structure.png"] {
   display: block;
   max-width: 680px;
   margin: 1.2em auto 0.2em;
   border-radius: 8px;
-  border: 1px solid var(--md-default-fg-color--lightest);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  border: 1px solid #d6d2c8;
+  box-shadow: 0 6px 24px rgba(26, 26, 26, 0.14);
 }
 
 /* 图注：居中小字 */

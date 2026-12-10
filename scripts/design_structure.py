@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs" / "images" / "structure.png"
 W, H = 1600, 2520
 
-PAPER = "#FAFAF8"     # 纸白底
+PAPER = "#FFFFFF"     # 图底纯白（页面底 #FAFAF8，留出边界）
 INK = "#1A1A1A"       # 正文黑
 GRAY = "#6E747E"      # 次级灰
 FAINT = "#9AA0A8"     # 标签灰
@@ -82,7 +82,6 @@ def main():
     center(d, "文化源头：《考工记》· 百工协作", y1 + 38, f_block, INK)
     f_quote = ImageFont.truetype(F_CN_LIGHT, 32)
     center(d, "一器而工聚焉者，车为多。", y1 + 122, f_quote, GRAY)
-    tag_right(d, "序言·引子｜第八节", y1 + 114, f_tag)
 
     arrow(d, W // 2, y1 + 210, y1 + 290)
 
@@ -91,7 +90,6 @@ def main():
     card(d, [M, y2, W - M, y2 + 190])
     center(d, "驾驭哲学：《执辔》· 系统驾驭", y2 + 38, f_block, INK)
     center(d, "善御马者，正衔勒，齐辔策。", y2 + 122, f_quote, GRAY)
-    tag_right(d, "序言·二｜八", y2 + 114, f_tag)
 
     arrow(d, W // 2, y2 + 210, y2 + 290)
 
@@ -104,22 +102,18 @@ def main():
     center(d, "从模型能力到工程能力", y3 + 122, f_box_title, INK)
     d.line([(M + 70, y3 + 226), (W - M - 70, y3 + 226)], fill=BORDER, width=1)
 
-    # 四命题 2×2，每命题标注支撑篇目
+    # 四命题 2×2（不标注支撑篇章——章节编号不入图，映射见正文与题注）
     f_num = ImageFont.truetype(F_MONO, 30)
     f_name = ImageFont.truetype(F_CN_HEAVY, 44)
-    f_sup = ImageFont.truetype(F_CN_LIGHT, 26)
-    props = [("01", "能力转化", "支撑：第一 · 三 · 五篇"),
-             ("02", "系统驾驭", "支撑：第四篇"),
-             ("03", "系统协作", "支撑：第二 · 三篇"),
-             ("04", "工程构建", "支撑：第五 · 六篇")]
+    props = [("01", "能力转化"), ("02", "系统驾驭"),
+             ("03", "系统协作"), ("04", "工程构建")]
     col_x = [W // 2 - 330, W // 2 + 330]
-    row_y = [y3 + 270, y3 + 460]
-    for idx, (num, name, sup) in enumerate(props):
+    row_y = [y3 + 290, y3 + 450]
+    for idx, (num, name) in enumerate(props):
         cx = col_x[idx % 2]
         cy = row_y[idx // 2]
         center(d, num, cy, f_num, ORANGE_DEEP, x0=cx - 280, x1=cx + 280)
         center(d, name, cy + 44, f_name, INK, x0=cx - 280, x1=cx + 280)
-        center(d, sup, cy + 106, f_sup, GRAY, x0=cx - 280, x1=cx + 280)
 
     arrow(d, W // 2, y3 + box_h + 25, y3 + box_h + 110)
 
@@ -128,7 +122,6 @@ def main():
     card(d, [M, y4, W - M, y4 + 190])
     center(d, "技术实践：Claude Code", y4 + 38, f_block, INK)
     center(d, "研究 · 拆解 · 实践 · 构建", y4 + 122, f_quote, GRAY)
-    tag_right(d, "第三篇｜第五篇", y4 + 114, f_tag)
 
     arrow(d, W // 2, y4 + 210, y4 + 290)
 
@@ -137,7 +130,6 @@ def main():
     card(d, [M, y5, W - M, y5 + 190])
     center(d, "自主智能体工程", y5 + 38, f_block, INK)
     center(d, "从工具使用者，到 Harness 构建者", y5 + 122, f_quote, GRAY)
-    tag_right(d, "第六篇", y5 + 114, f_tag)
 
     # ---- 图注不画进图内：以 Markdown 题注形式放在图片下方 ----
 
