@@ -100,7 +100,8 @@
 .md-typeset img[src$="images/cc_architecture.png"],
 .md-typeset img[src$="images/ch1_workshop.png"],
 .md-typeset img[src$="images/ch1_avalanche.png"],
-.md-typeset img[src$="images/ch1_charioteer.png"] {
+.md-typeset img[src$="images/ch1_charioteer.png"],
+.md-typeset img[src$="images/ch10_opener.png"] {
   display: block;
   max-width: 680px;
   margin: 1.2em auto 0.2em;
