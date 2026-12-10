@@ -13,6 +13,23 @@
   background-color: rgba(20, 21, 26, 0.97);
 }
 
+/* ===== 封面配色体系：黑 #0A0A0B / 纸白 #E8E6E1 / 橙 #FF7A1A ===== */
+/* 浅色模式：纸白底 + 黑字，链接用深一档的橙保证对比度，悬停亮橙 */
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: #b45309;
+  --md-accent-fg-color: #ff7a1a;
+}
+/* 深色模式：与封面完全同款 */
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #0a0a0b;
+  --md-default-fg-color: #e8e6e1;
+  --md-primary-fg-color: #141518;
+  --md-header-bg-color: #141518;
+  --md-typeset-a-color: #ff7a1a;
+  --md-accent-fg-color: #ff7a1a;
+  --md-code-bg-color: #141518;
+}
+
 /* ===== 书籍级正文版式 ===== */
 /* 中文正文：首行缩进两字符、两端对齐、放大行距 */
 .md-typeset p {
