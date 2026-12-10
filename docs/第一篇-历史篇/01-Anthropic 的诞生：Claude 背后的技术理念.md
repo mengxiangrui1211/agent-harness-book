@@ -215,7 +215,7 @@ HHH 三原则——Helpful（有帮助）、Honest（诚实）、Harmless（无�
 
 从"会回答"到"会行动"，中间隔着两道门槛：
 
-![图 1-1　从 Chatbot 到 Agent 的两道门槛](images/thresholds.png)
+![图 1-1　从 Chatbot 到 Agent 的两道门槛](../images/thresholds.png)
 
 <p class="figure-caption">图 1-1　从 Chatbot 到 Agent 的两道门槛</p>
 
