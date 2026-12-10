@@ -93,14 +93,23 @@
 }
 
 /* ===== 首页封面 ===== */
-/* 首页封面：收窄、居中、细边框，如装裱的图版 */
-.md-typeset img[src="cover.png"] {
+/* 封面与图版：收窄、居中、细边框，如装裱的图版 */
+.md-typeset img[src="cover.png"],
+.md-typeset img[src="images/structure.png"] {
   display: block;
-  max-width: 720px;
-  margin: 1.2em auto 0.4em;
+  max-width: 680px;
+  margin: 1.2em auto 0.2em;
   border-radius: 8px;
   border: 1px solid var(--md-default-fg-color--lightest);
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+/* 图注：居中小字 */
+.md-typeset .figure-caption {
+  text-align: center;
+  text-indent: 0;
+  font-size: 0.85rem;
+  color: var(--md-default-fg-color--light);
 }
 
 /* 首页主标题：更沉着的墨色 */
