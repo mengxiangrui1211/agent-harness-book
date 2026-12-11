@@ -38,7 +38,7 @@
 
 ## 12.2　Agent Skills 正式发布
 
-2025 年 10 月 16 日，Anthropic 发布 Agent Skills[1][2]，同一天在 Claude Code、Claude API 和 Claude.ai 三端同步可用。三端同步不是小事：同一个 Skill 文件夹，工程师可以在终端里让它执行，产品经理可以在网页对话里让它生成报告，自动化流水线可以通过 API 调用它——一次封装，三个世界通用。
+2025 年 10 月 16 日，Anthropic 发布 Agent Skills[1][2]，同一天在 Claude Code、Claude API 和 Claude.ai 三端同步可用。三端同步不是小事：同一个 Skill 文件夹，工程师可以在终端里让它执行，产品经理可以在网页对话里让它生成报告，自动化流水线可以通过 API 调用它——一次封装，三个世界通用。不过三端的交付形态并不相同：在 Claude Code 与项目仓库里，Skill 以文件夹形式存在；而在 Claude.ai 与 API 中，Skill 则以 ZIP 压缩包的形式上传——同一个能力，两种打包形态，底层格式一致[1][2]。
 
 发布公告自带了一个完整的演示案例——**PDF Skill**，即同场发布的 Claude 文档编辑能力背后的那个 Skill[2]。官方用它把机制演示了一遍：Claude 懂 PDF 的内容但不能直接操纵它（比如填表单），PDF Skill 补上这个缺口；SKILL.md 引用两个附属文件，填表单指令单独放进 forms.md，核心文件保持精简——「Claude 只在填表单时才读它」；Skill 里预写了一个提取表单字段的 Python 脚本，官方特别说明：Claude 运行脚本时，脚本与 PDF 都不进入上下文。这个案例的价值在于它是**可核对的原件**——官方把 PDF Skill 放在开源仓库 github.com/anthropics/skills 里，读者可以直接翻看实物；本章 12.9 的脚本三动作辨析、12.12 的加载生命周期，都能在这个原件里找到对应。
 
