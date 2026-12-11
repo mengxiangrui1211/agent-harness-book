@@ -55,7 +55,7 @@ def main():
     f_node = ImageFont.truetype(F_CN_LIGHT, 26)
     f_small = ImageFont.truetype(F_CN_LIGHT, 24)
 
-    img = Image.new("RGB", (W, 510), PAPER)
+    img = Image.new("RGB", (W, 730), PAPER)
     d = ImageDraw.Draw(img)
 
     y = 80
@@ -92,6 +92,7 @@ def main():
     node(d, bx + 60, yb + 284, half - 120, 64, "执行任务", f_node, PAPER, ORANGE, ORANGE_DEEP, 2)
     center(d, "专业知识留在执行者上下文中", yb + 420, f_small, GRAY, x0=bx, x1=bx + half)
 
+    assert yb + 450 < 730, f"底部溢出：{yb + 450}"
     img.save(OUT, "PNG")
     print(f"saved: {OUT}")
 
