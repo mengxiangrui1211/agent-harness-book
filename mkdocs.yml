@@ -68,6 +68,7 @@ nav:
       - 第 8 章 Memory Engineering: 第二篇-理论篇/08-Memory Engineering：智能体记忆系统.md
       - 第 9 章 Agent Reliability: 第二篇-理论篇/09-Agent Reliability：可靠性、安全性与可控性.md
   - 第三篇 · 核心篇:
+      - 第三篇扉页: 第三篇-核心篇/扉页.md
       - 第 10 章 整体架构与工作原理: 第三篇-核心篇/10-Claude Code 整体架构与工作原理.md
       - 第 11 章 CLAUDE.md: 第三篇-核心篇/11-CLAUDE.md：项目上下文与指令管理.md
       - 第 12 章 Skills: 第三篇-核心篇/12-Skills：Agent 专业能力的封装体系.md
