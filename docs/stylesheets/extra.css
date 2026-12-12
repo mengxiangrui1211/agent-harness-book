@@ -91,14 +91,17 @@
   margin-top: 2.2em;
   letter-spacing: 0.02em;
 }
-/* 三级标题：橙色左侧竖条 + 浅橙背景，与御者蓝图图版体系同源 */
+/* 三级标题：橙色左侧竖条 + 暖橙实底，与御者蓝图图版体系同源 */
 .md-typeset h3 {
   margin-top: 1.8em;
-  padding: 0.35em 0.6em;
+  padding: 0.5em 0.8em;
   border-left: 3px solid #ff7a1a;
-  border-radius: 0 4px 4px 0;
-  background: rgba(255, 122, 26, 0.14);
+  border-radius: 0 6px 6px 0;
+  background: #FFF3E9;
   line-height: 1.4;
+}
+[data-md-color-scheme="slate"] .md-typeset h3 {
+  background: rgba(255, 122, 26, 0.12);
 }
 
 /* ===== 首页封面 ===== */
