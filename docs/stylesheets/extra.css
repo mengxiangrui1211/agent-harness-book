@@ -91,11 +91,13 @@
   margin-top: 2.2em;
   letter-spacing: 0.02em;
 }
-/* 三级标题：橙色左侧竖条，与御者蓝图图版体系同源 */
+/* 三级标题：橙色左侧竖条 + 浅橙背景，与御者蓝图图版体系同源 */
 .md-typeset h3 {
   margin-top: 1.8em;
-  padding-left: 0.6em;
+  padding: 0.35em 0.6em;
   border-left: 3px solid #ff7a1a;
+  border-radius: 0 4px 4px 0;
+  background: rgba(255, 122, 26, 0.08);
   line-height: 1.4;
 }
 
