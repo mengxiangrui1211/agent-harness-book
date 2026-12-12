@@ -91,6 +91,13 @@
   margin-top: 2.2em;
   letter-spacing: 0.02em;
 }
+/* 三级标题：橙色左侧竖条，与御者蓝图图版体系同源 */
+.md-typeset h3 {
+  margin-top: 1.8em;
+  padding-left: 0.6em;
+  border-left: 3px solid #ff7a1a;
+  line-height: 1.4;
+}
 
 /* ===== 首页封面 ===== */
 /* 封面与图版：收窄、居中、可见边界（目录通配：新增图无需改 CSS；子页面路径带 ../ 前缀，含 "/images/" 即可命中） */
