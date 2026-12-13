@@ -187,7 +187,7 @@ modem-build-skill/
 
 不过，这些文件并不是随意堆放在一起的。它们各自承担着不同的角色。
 
-#### SKILL.md：整个 Skill 的入口
+#### 1　SKILL.md：整个 Skill 的入口
 
 先看最上面的 SKILL.md。
 
@@ -206,7 +206,7 @@ modem-build-skill/
 
 至于它的具体文件格式、YAML 元数据、Markdown 正文以及编写规范，我们放在下一节专门介绍。
 
-#### scripts/：存放程序资源
+#### 2　scripts/：存放程序资源
 
 再看 scripts/ 目录。
 
@@ -218,7 +218,7 @@ modem-build-skill/
 
 文字负责描述工作方法，程序负责承载可以重复执行的操作。
 
-#### references/：存放参考资料
+#### 3　references/：存放参考资料
 
 接下来是 references/。
 
@@ -237,7 +237,7 @@ references/
 
 当某项任务涉及相关问题时，Agent 可以根据工作说明进一步使用这些资料。
 
-#### assets/：存放配套资源
+#### 4　assets/：存放配套资源
 
 最后是 assets/。
 
