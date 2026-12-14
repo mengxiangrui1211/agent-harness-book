@@ -58,6 +58,10 @@ MCP 的核心设计目标可以用一句话概括：把 N×M 的集成问题压�
 
 围绕这个目标，MCP 的架构划定了三个角色\[2]。
 
+![图 13-1　MCP 的架构：Host、Client 与 Server](../images/mcp_architecture.png)
+
+<p class="figure-caption">图 13-1　MCP 的架构：Host、Client 与 Server</p>
+
 **Host（宿主）**是用户使用的 AI 应用本身——Claude 桌面版、Claude Code、某个 IDE 插件，或任何想让模型连接外部的程序。Host 决定连接哪些 Server，也决定把什么权限交给模型。
 
 **Client（客户端）**是 Host 内部的连接器。规范规定每个 Client 与一个 Server 保持一对一的连接\[2]——一个 Host 想连五个 Server，内部就有五个 Client。这个一对一的约束看起来多余，实际上是对隔离的坚持：每条连接有独立的会话与能力协商，Server 之间互不可见，一条连接出问题不会波及其他连接。
